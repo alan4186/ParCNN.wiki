@@ -1,0 +1,1 @@
+Welcome to the ParCNN wiki!  This project is still a work in progress but the goal is to create a parametric hardware implementation of a convolutional neural network. 
